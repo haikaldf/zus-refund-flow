@@ -1,7 +1,8 @@
+import { OrderPage } from './OrderPage'
+
+/** The back office's router would supply the order ID. Navigation is out of scope here. */
+const ORDER_ID = 'ORD-10482'
+
 export function App() {
-  return (
-    <main className="mx-auto max-w-4xl p-6">
-      <h1 className="text-2xl font-semibold">Order</h1>
-    </main>
-  )
+  return <OrderPage orderId={ORDER_ID} />
 }

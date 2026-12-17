@@ -1,1 +1,27 @@
 @import 'tailwindcss';
+
+@theme {
+  --color-ink: #17202c;
+  --color-muted: #55606f;
+  --color-line: #d9dfe7;
+  --color-canvas: #f3f5f8;
+  --color-accent: #1d4ed8;
+  --color-accent-strong: #1a3fae;
+  --color-accent-soft: #eaf0fe;
+  --color-danger: #b42318;
+  --color-danger-soft: #fef1f0;
+  --color-warning: #8a4b08;
+  --color-warning-soft: #fdf3e1;
+  --color-success: #17663a;
+  --color-success-soft: #e8f6ed;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
