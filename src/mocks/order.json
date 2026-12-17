@@ -1,0 +1,63 @@
+{
+  "orderId": "ORD-10482",
+  "status": "completed",
+  "country": "MY",
+  "placedAt": "2026-10-26T01:15:00Z",
+  "currency": "MYR",
+  "deliveryFee": 5.0,
+  "deliveryFeeStatus": "paid",
+  "items": [
+    {
+      "lineId": "L1",
+      "name": "Iced Spanish Latte",
+      "unitPrice": 13.9,
+      "units": [
+        {
+          "unitId": "L1-1",
+          "status": "refunded",
+          "addons": [
+            { "addonId": "A1", "name": "Extra Shot", "unitPrice": 2.0, "status": "refunded" }
+          ]
+        },
+        {
+          "unitId": "L1-2",
+          "status": "paid",
+          "addons": [{ "addonId": "A1", "name": "Extra Shot", "unitPrice": 2.0, "status": "paid" }]
+        }
+      ]
+    },
+    {
+      "lineId": "L2",
+      "name": "Hazelnut Americano with Oat Milk and Brown Sugar Syrup",
+      "unitPrice": 11.9,
+      "units": [
+        {
+          "unitId": "L2-1",
+          "status": "paid",
+          "addons": [
+            { "addonId": "A2", "name": "Oat Milk", "unitPrice": 1.5, "status": "paid" },
+            { "addonId": "A3", "name": "Brown Sugar Syrup", "unitPrice": 1.0, "status": "paid" }
+          ]
+        },
+        {
+          "unitId": "L2-2",
+          "status": "refunded",
+          "addons": [
+            { "addonId": "A2", "name": "Oat Milk", "unitPrice": 1.5, "status": "paid" },
+            { "addonId": "A3", "name": "Brown Sugar Syrup", "unitPrice": 1.0, "status": "paid" }
+          ]
+        }
+      ]
+    },
+    {
+      "lineId": "L3",
+      "name": "Butter Croissant",
+      "unitPrice": 7.9,
+      "units": [
+        { "unitId": "L3-1", "status": "paid", "addons": [] },
+        { "unitId": "L3-2", "status": "paid", "addons": [] },
+        { "unitId": "L3-3", "status": "paid", "addons": [] }
+      ]
+    }
+  ]
+}
