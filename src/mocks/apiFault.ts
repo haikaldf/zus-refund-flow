@@ -1,0 +1,11 @@
+/** An error the mock API answers with, as `{ code, message }` and an HTTP status. */
+export class ApiFault extends Error {
+  readonly status: number
+  readonly code: string
+
+  constructor(status: number, code: string, message: string) {
+    super(message)
+    this.status = status
+    this.code = code
+  }
+}
