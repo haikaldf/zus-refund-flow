@@ -2,7 +2,7 @@
 
 An order page and refund flow for back-office staff: select items, review, confirm. There is no backend, so a mock API answers the app's requests in the browser.
 
-**Live app:** TODO: add the GitHub Pages link
+**Live app:** https://haikaldf.github.io/zus-refund-flow/
 
 ## Run it
 
@@ -165,8 +165,6 @@ Both sides add up whole sen rather than decimals, which avoids rounding errors. 
 3. Refund history on the order page.
 4. Load the refund modal only when it is opened, to make the first load smaller.
 
-**Time spent:** TODO
+**Time spent:** about 8 hours
 
 **AI tools:** Claude Code (Claude Opus 5.5) drafted the plan, the code, the tests and this README. It also ran a code review that found nine bugs, which are fixed and have tests. I made the four main product decisions (the `L2-2` add-ons, the delivery fee, the backend quote and MSW) and approved the plan. [CLAUDE.md](CLAUDE.md) holds the rules it followed.
-
-TODO: describe what you reviewed and changed yourself.
